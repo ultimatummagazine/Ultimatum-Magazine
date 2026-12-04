@@ -882,6 +882,145 @@ footer p{
 .guillo-destination p{color:#ccc;line-height:1.7;font-size:.9rem;}
 @media(max-width:700px){.guillo-section{padding:75px 4%;}.guillo-cover{grid-template-columns:1fr;}.guillo-cover img{min-height:0;height:auto;}.guillo-info{padding:35px 25px;}.guillo-destinations{grid-template-columns:1fr;}}
 
+
+/* =========================================
+   JAY WHEELER · LA VOZ FAVORITA WORLD TOUR
+========================================= */
+.jay-card-photo{
+    display:block;
+    width:100%;
+    height:290px;
+    object-fit:cover;
+    object-position:center 25%;
+    background:#101820;
+}
+.jay-photo-wrap{
+    max-width:1200px;
+    margin:0 auto 35px;
+    overflow:hidden;
+    background:#101820;
+    border:1px solid #00a8ff66;
+}
+.jay-feature-photo{
+    display:block;
+    width:100%;
+    max-height:650px;
+    min-height:300px;
+    object-fit:cover;
+    object-position:center 25%;
+}
+.jay-section{
+    background:#101820;
+    color:#fff;
+}
+.jay-section .ccme-intro h2,
+.jay-section .ccme-story .lead{
+    color:#fff;
+}
+.jay-section .ccme-intro p,
+.jay-section .ccme-story p{
+    color:#d0d7dc;
+}
+.jay-cover{
+    max-width:1200px;
+    min-height:440px;
+    margin:0 auto 65px;
+    padding:55px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    align-items:flex-start;
+    background:
+        radial-gradient(circle at 78% 25%, rgba(0,168,255,.55), transparent 30%),
+        linear-gradient(135deg,#152d40 0%,#0b1118 58%,#030609 100%);
+    border:1px solid #00a8ff66;
+}
+.jay-cover .jay-cover-kicker{
+    color:#8edcff;
+    font-size:.75rem;
+    font-weight:800;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    margin-bottom:18px;
+}
+.jay-cover h3{
+    max-width:850px;
+    color:#fff;
+    font-size:clamp(2.7rem,7vw,6.2rem);
+    line-height:.9;
+    letter-spacing:-3px;
+    margin-bottom:20px;
+}
+.jay-cover p{
+    color:#d0d7dc;
+    font-size:1rem;
+    line-height:1.7;
+}
+.jay-facts{
+    max-width:1200px;
+    margin:0 auto 45px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+.jay-fact{
+    padding:24px;
+    background:#192630;
+    border:1px solid #344854;
+    border-bottom:3px solid #00a8ff;
+}
+.jay-fact span{
+    display:block;
+    color:#8edcff;
+    font-size:.68rem;
+    font-weight:800;
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+.jay-fact strong{
+    color:#fff;
+    line-height:1.45;
+}
+.jay-note{
+    max-width:1200px;
+    margin:0 auto;
+    color:#aebbc3;
+    font-size:.78rem;
+    line-height:1.7;
+}
+.jay-actions{
+    max-width:1200px;
+    margin:30px auto 0;
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+}
+.jay-actions a{
+    display:inline-block;
+    padding:14px 22px;
+    text-decoration:none;
+    font-size:.72rem;
+    font-weight:800;
+    letter-spacing:1.2px;
+    text-transform:uppercase;
+    border:1px solid #00a8ff;
+    color:#fff;
+    transition:.2s;
+}
+.jay-actions a:hover{
+    background:#00a8ff;
+    color:#071018;
+}
+@media(max-width:700px){
+    .jay-section{padding:75px 4%;}
+    .jay-cover{min-height:360px;padding:28px;}
+    .jay-feature-photo{min-height:220px;max-height:430px;}
+    .jay-cover h3{letter-spacing:-1.5px;}
+    .jay-facts{grid-template-columns:1fr;}
+    .jay-actions{flex-direction:column;}
+    .jay-actions a{text-align:center;}
+}
+
 </style>
 
 </head>
@@ -1023,14 +1162,15 @@ footer p{
 
         <div class="card">
             <img
+                class="jay-card-photo"
                 loading="lazy"
-                src="poder-sindical.jpg"
-                alt="Cartel del concierto Poder Sindical del 15 de noviembre de 2026 en el Palacio Vistalegre"
+                src="jay-wheeler.jpg"
+                alt="Jay Wheeler, imagen promocional del artista"
             >
             <div class="card-content">
-                <h3>Poder Sindical: concierto por la vivienda el 15 de noviembre en el Palacio Vistalegre</h3>
-                <p>El Palacio Vistalegre acogerá una cita musical el domingo 15 de noviembre, a partir de las 17:00 horas, con una amplia programación de artistas.</p>
-                <a class="card-link" href="#poder-sindical">Leer la noticia →</a>
+                <h3>Jay Wheeler llega a Madrid con «La Voz Favorita World Tour»</h3>
+                <p>El artista puertorriqueño actuará el 13 de diciembre de 2026 en el Movistar Arena. Te contamos todo sobre su próxima cita en la capital.</p>
+                <a class="card-link" href="#jay-wheeler">Leer la previa →</a>
             </div>
         </div>
 
@@ -1091,71 +1231,106 @@ footer p{
 </section>
 
 <!-- =========================================
-     PODER SINDICAL · CONCIERTO POR LA VIVIENDA
+     JAY WHEELER · LA VOZ FAVORITA WORLD TOUR
+     Previa editorial · Ultimatum Magazine
 ========================================= -->
-
-<section class="ccme-section" id="poder-sindical">
+<section class="ccme-section jay-section" id="jay-wheeler">
 
     <div class="ccme-intro">
-        <span class="ccme-kicker">
-            Próximo concierto · Madrid · 15 noviembre 2026
-        </span>
-
-        <h2>PODER SINDICAL: EL FUTURO ES CON VIVIENDA</h2>
-
+        <span class="ccme-kicker">Previa especial · Música urbana · Madrid · Diciembre 2026</span>
+        <h2>JAY WHEELER EN MADRID</h2>
         <p>
-            El próximo <strong>15 de noviembre de 2026</strong>, el
-            <strong>Palacio Vistalegre</strong> de Madrid será el escenario
-            de <strong>Poder Sindical</strong>, una cita musical que reunirá
-            a numerosos artistas bajo el lema <strong>«El futuro es con vivienda»</strong>.
-            La convocatoria está anunciada para las <strong>17:00 horas</strong>.
+            Jay Wheeler aterriza en la capital con <strong>«La Voz Favorita World Tour»</strong>.
+            El artista puertorriqueño tiene una cita con el público madrileño el
+            <strong>domingo 13 de diciembre de 2026</strong> en el Movistar Arena,
+            en una noche dedicada a las canciones que han marcado su trayectoria
+            dentro del género urbano y la música romántica latina.
         </p>
     </div>
 
-    <div class="ccme-cover">
+    <div class="jay-photo-wrap">
         <img
+            class="jay-feature-photo"
             loading="lazy"
-            src="poder-sindical.jpg"
-            alt="Cartel de Poder Sindical, concierto del 15 de noviembre de 2026 en el Palacio Vistalegre"
+            src="jay-wheeler.jpg"
+            alt="Jay Wheeler en una fotografía promocional para su previa en Madrid"
         >
-        <div class="ccme-cover-caption">
-            <strong>Poder Sindical · Palacio Vistalegre · Madrid</strong>
-        </div>
+    </div>
+
+    <div class="jay-cover">
+        <span class="jay-cover-kicker">La Voz Favorita World Tour · Madrid</span>
+        <h3>JAY<br>WHEELER</h3>
+        <p>Domingo, 13 de diciembre de 2026 · Movistar Arena</p>
     </div>
 
     <article class="ccme-story">
-
         <p class="lead">
-            Música y reivindicación se darán la mano en el Palacio Vistalegre
-            el domingo 15 de noviembre con la celebración de Poder Sindical.
+            Madrid se prepara para recibir a Jay Wheeler en una de las paradas de
+            «La Voz Favorita World Tour». El cantante puertorriqueño actuará en el
+            Movistar Arena el próximo 13 de diciembre, en un concierto que acercará
+            su repertorio al público español.
         </p>
 
         <p>
-            El cartel reúne una amplia selección de nombres de la música
-            y la cultura: Alpilpil, Amaral, Biznaga, Delaossa, Facu Díaz,
-            Ill Pekeño &amp; Ergo Pro, Inés Hernand, La M.O.D.A., La Plazuela,
-            La Prados, Las Petunias, Lia Kali, Marc Bianrés, Metrika,
-            Miguel Maldonado, Nerea Pérez de las Heras, Parquesvr,
-            Restinga, Rodrigo Cuevas, Rozalén, Samantha Hudson,
-            Toldos Verdes, Tremenda Jauría, Yunez Chaib y Zahara.
+            Conocido por combinar sonidos urbanos, reguetón y canciones de marcado
+            carácter romántico, Jay Wheeler se ha consolidado como una de las voces
+            reconocibles de la música latina actual. Su propuesta conecta la energía
+            del directo con temas que han acompañado su evolución artística y su
+            relación con el público.
         </p>
 
         <p>
-            La cita está impulsada por el Sindicato de Inquilinas e Inquilinos
-            de Madrid y se presenta con un mensaje claro: <strong>«El futuro
-            es con vivienda»</strong>. Una jornada que propone reunir al
-            público en torno a la música y a la reivindicación del derecho
-            a la vivienda.
+            La gira «La Voz Favorita World Tour» da nombre a esta nueva etapa de
+            conciertos. La fecha madrileña permitirá disfrutar en directo de su
+            universo musical en uno de los principales recintos de la capital.
         </p>
 
         <p>
-            El concierto tendrá lugar en el <strong>Palacio Vistalegre</strong>
-            el <strong>15 de noviembre de 2026</strong>, a partir de las
-            <strong>17:00 horas</strong>. La información de entradas figura
-            en Ticketmaster.
+            La organización anuncia la apertura de puertas a las <strong>19:00 h</strong>
+            y el comienzo del concierto a las <strong>20:30 h</strong>. Los horarios
+            pueden estar sujetos a cambios, por lo que recomendamos consultar la
+            información oficial antes de acudir al recinto.
         </p>
 
+        <p>
+            Desde <strong>Ultimatum Magazine</strong> seguiremos de cerca la cita y
+            compartiremos la cobertura posterior al concierto si contamos con la
+            correspondiente autorización y acreditación de prensa.
+        </p>
     </article>
+
+    <div class="jay-facts">
+        <div class="jay-fact">
+            <span>ARTISTA</span>
+            <strong>Jay Wheeler</strong>
+        </div>
+        <div class="jay-fact">
+            <span>GIRA</span>
+            <strong>La Voz Favorita World Tour</strong>
+        </div>
+        <div class="jay-fact">
+            <span>FECHA Y HORA</span>
+            <strong>13 diciembre 2026 · 20:30 h</strong>
+        </div>
+        <div class="jay-fact">
+            <span>RECINTO</span>
+            <strong>Movistar Arena · Madrid</strong>
+        </div>
+    </div>
+
+    <p class="jay-note">
+        Información previa elaborada por Ultimatum Magazine. La apertura de puertas
+        está prevista para las 19:00 h y los horarios pueden variar. La publicación
+        de esta previa no implica que el medio disponga de acreditación o acceso al evento.
+    </p>
+
+    <div class="jay-actions">
+        <a href="https://movistararena.es/programacion/evento/jay-wheeler-la-voz-favorita-world-tour"
+           target="_blank" rel="noopener noreferrer">Información del Movistar Arena</a>
+        <a href="https://www.livenation.es/event/jay-wheeler-la-voz-favorita-madrid-tickets-edp1698287"
+           target="_blank" rel="noopener noreferrer">Información de Live Nation</a>
+        <a href="mailto:ultimatum.magazine@gmail.com?subject=Solicitud%20de%20acreditaci%C3%B3n%20de%20prensa%20-%20Jay%20Wheeler%20Madrid">Contacto de prensa</a>
+    </div>
 
 </section>
 
@@ -1824,44 +1999,31 @@ footer p{
 >
 
     <h2 class="title">
-        Próximos Eventos en Madrid y España
+        Próximos conciertos en Madrid
     </h2>
-<div class="evento">
 
-        <h4>
-            Madrid Salvaje
-        </h4>
-
-        <p>
-            25 y 26 de Septiembre · Madrid · España
-        </p>
-
-    </div>
-
+    <p class="agenda-updated" style="max-width:1200px;margin:0 auto 28px;color:#555;line-height:1.6;">
+        Agenda revisada el 4 de diciembre de 2026. Fechas y horarios sujetos a posibles cambios por parte de los organizadores.
+    </p>
 
     <div class="evento">
-
-        <h4>
-            Brava Madrid
-        </h4>
-
-        <p>
-            18 y 19 de Septiembre · Madrid · España
-        </p>
-
+        <h4>Sticky M.A. · Gira 2026–2027</h4>
+        <p>Domingo 13 de diciembre de 2026 · 19:00 h · Sala BUT (Ochoymedio) · Madrid</p>
+        <p style="margin-top:8px;"><strong>Estado:</strong> entradas agotadas según la sala.</p>
+        <p style="margin-top:8px;"><a href="https://ochoymedioclub.com/conciertos/sticky-m-a-13/" target="_blank" rel="noopener noreferrer">Información del concierto · Ochoymedio</a></p>
     </div>
 
+    <div class="evento">
+        <h4>Jay Wheeler · La Voz Favorita World Tour</h4>
+        <p>Domingo 13 de diciembre de 2026 · Apertura de puertas 19:00 h · Concierto 20:30 h · Movistar Arena · Madrid</p>
+        <p style="margin-top:8px;"><a href="https://movistararena.es/programacion/evento/jay-wheeler-la-voz-favorita-world-tour" target="_blank" rel="noopener noreferrer">Información y entradas · Movistar Arena</a></p>
+    </div>
 
     <div class="evento">
-
-        <h4>
-            Ultimatum Sessions
-        </h4>
-
-        <p>
-            15 de Agosto · Cobertura Especial
-        </p>
-
+        <h4>Ruslana · Gira 2026</h4>
+        <p>Domingo 20 de diciembre de 2026 · 21:00 h · Live Las Ventas · Madrid</p>
+        <p style="margin-top:8px;">Apertura de puertas: 20:00 h. Una de las últimas fechas de su gira de 2026.</p>
+        <p style="margin-top:8px;"><a href="https://www.ticketmaster.es/event/ruslana-entradas/1813818976" target="_blank" rel="noopener noreferrer">Información y entradas · Ticketmaster</a></p>
     </div>
 
 </section>
