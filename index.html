@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
 
 <html lang="es">
 <head>
@@ -30,986 +29,28 @@
 <title>Ultimatum Magazine | Música, conciertos y cultura</title>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
-
-/* =========================================
-   RESET
-========================================= */
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Montserrat',sans-serif;
-}
-
-html{
-    scroll-behavior:smooth;
-}
-
-body{
-    background:#f4f1eb;
-    color:#171717;
-    overflow-x:hidden;
-}
-
-
-/* =========================================
-   HEADER
-========================================= */
-
-header{
-    position:fixed;
-    top:0;
-    left:0;
-    width:100%;
-    padding:20px 5%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    background:rgba(255,255,255,.94);
-    backdrop-filter:blur(10px);
-    z-index:999;
-    border-bottom:1px solid #00a8ff33;
-}
-
-.logo{
-    font-size:2rem;
-    font-weight:800;
-    color:#171717;
-    text-shadow:none;
-}
-
-.logo span{
-    color:#00a8ff;
-}
-
-nav a{
-    text-decoration:none;
-    color:#171717;
-    margin-left:25px;
-    font-weight:600;
-    transition:.3s;
-}
-
-nav a:hover{
-    color:#00a8ff;
-}
-
-
-/* =========================================
-   HERO
-========================================= */
-
-.hero{
-    min-height:calc(100vh - 78px);
-    margin-top:78px;
-    padding:90px 6% 85px;
-    background:#f7f6f3;
-    position:relative;
-    overflow:hidden;
-    border-bottom:1px solid #d9d9d6;
-}
-
-.hero::before{
-    content:"";
-    position:absolute;
-    top:0;
-    left:6%;
-    right:6%;
-    height:1px;
-    background:#171717;
-}
-
-.hero::after{
-    content:"";
-    position:absolute;
-    width:420px;
-    height:420px;
-    right:-180px;
-    bottom:-220px;
-    border:1px solid rgba(0,168,255,.16);
-    border-radius:50%;
-}
-
-.hero-content{
-    max-width:1180px;
-    margin:0 auto;
-    text-align:left;
-    position:relative;
-    z-index:2;
-}
-
-.hero-kicker{
-    display:flex;
-    align-items:center;
-    gap:14px;
-    margin-bottom:28px;
-    font-size:.72rem;
-    font-weight:800;
-    letter-spacing:3px;
-    color:#00a8ff;
-}
-
-.hero-kicker::before{
-    content:"";
-    width:48px;
-    height:2px;
-    background:#00a8ff;
-}
-
-.hero-content h1{
-    max-width:1050px;
-    margin:0 0 28px;
-    font-size:clamp(3.4rem,8vw,8.2rem);
-    line-height:.88;
-    letter-spacing:-5px;
-    font-weight:800;
-    color:#111;
-}
-
-.hero-content h1 span{
-    color:#00a8ff;
-}
-
-.hero-content p{
-    max-width:650px;
-    margin:0;
-    font-size:1.05rem;
-    line-height:1.8;
-    color:#555;
-}
-
-.buttons{
-    display:flex;
-    gap:12px;
-    margin-top:38px;
-}
-
-.btn{
-    margin:0;
-    border-radius:0;
-    padding:14px 22px;
-    font-size:.78rem;
-    letter-spacing:1.2px;
-    text-transform:uppercase;
-    display:inline-block;
-    text-decoration:none;
-    font-weight:700;
-    transition:.3s;
-}
-
-.btn-primary{
-    background:#111;
-    color:#fff;
-}
-
-.btn-primary:hover{
-    background:#00a8ff;
-}
-
-.btn-secondary{
-    border:1px solid #111;
-    color:#111;
-    background:transparent;
-}
-
-.btn-secondary:hover{
-    background:#111;
-    color:#fff;
-}
-
-
-/* =========================================
-   SECCIONES
-========================================= */
-
-.section{
-    width:100%;
-    padding:100px 6%;
-    background:#f7f6f3;
-}
-
-.title{
-    text-align:center;
-    font-size:clamp(2.2rem,5vw,3.5rem);
-    margin-bottom:60px;
-    color:#171717;
-}
-
-.section-heading-editorial{
-    max-width:1180px;
-    margin:0 auto 45px;
-    border-top:1px solid #171717;
-    padding-top:18px;
-}
-
-.section-heading-editorial > span{
-    display:block;
-    font-size:.68rem;
-    font-weight:800;
-    letter-spacing:2.5px;
-    color:#00a8ff;
-    margin-bottom:10px;
-}
-
-.section-heading-editorial .title{
-    margin:0 0 10px;
-    text-align:left;
-    font-size:clamp(2rem,4vw,3.5rem);
-    letter-spacing:-1.5px;
-}
-
-.section-heading-editorial p{
-    color:#666;
-    font-size:.95rem;
-}
-
-
-/* =========================================
-   NOTICIAS
-========================================= */
-
-.grid{
-    width:100%;
-    max-width:1180px;
-    margin:0 auto;
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:22px;
-}
-
-.card{
-    width:100%;
-    background:#fff;
-    border:1px solid #d8d8d5;
-    border-radius:0;
-    overflow:hidden;
-    transition:.3s;
-}
-
-.card:hover{
-    transform:translateY(-3px);
-}
-
-.card img{
-    width:100%;
-    height:290px;
-    object-fit:cover;
-    display:block;
-}
-
-.card-content{
-    padding:25px;
-}
-
-.card-content h3{
-    margin-bottom:15px;
-    color:#111;
-    font-size:1.18rem;
-    line-height:1.35;
-}
-
-.card-content p{
-    line-height:1.65;
-    color:#666;
-    font-size:.88rem;
-}
-
-.card-link{
-    display:inline-block;
-    margin-top:18px;
-    color:#111;
-    font-size:.72rem;
-    font-weight:800;
-    letter-spacing:1.4px;
-    text-transform:uppercase;
-    text-decoration:none;
-}
-
-.card-link:hover{
-    color:#00a8ff;
-}
-
-
-
-
-/* =========================================
-   YUNG BEEF · THE END OF EL PLUGGG
-========================================= */
-.yung-section{width:100%;padding:110px 5%;background:#111;color:#fff;}
-.yung-intro{max-width:1100px;margin:0 auto 55px;text-align:center;}
-.yung-kicker{display:inline-block;color:#00a8ff;font-size:.78rem;font-weight:800;letter-spacing:3px;text-transform:uppercase;margin-bottom:20px;}
-.yung-intro h2{font-size:clamp(2.7rem,7vw,6rem);line-height:.95;letter-spacing:-3px;margin-bottom:25px;color:#fff;}
-.yung-intro h2 span{color:#00a8ff;}
-.yung-intro p{max-width:850px;margin:auto;color:#c9c9c9;font-size:1.02rem;line-height:1.9;}
-.yung-cover{max-width:1150px;margin:0 auto 45px;display:grid;grid-template-columns:minmax(260px,.8fr) 1.2fr;background:#1b1b1b;border:1px solid #333;}
-.yung-cover img{width:100%;height:100%;max-height:680px;object-fit:contain;background:#080808;display:block;}
-.yung-info{padding:48px;display:flex;flex-direction:column;justify-content:center;}
-.yung-info .eyebrow{color:#00a8ff;font-size:.72rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:18px;}
-.yung-info h3{font-size:clamp(2rem,4vw,3.5rem);line-height:1;margin-bottom:22px;color:#fff;}
-.yung-info p{color:#ccc;line-height:1.85;margin-bottom:17px;font-size:.94rem;}
-.yung-facts{max-width:1150px;margin:0 auto 35px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
-.yung-fact{padding:25px;background:#1b1b1b;border:1px solid #333;border-bottom:3px solid #00a8ff;}
-.yung-fact span{display:block;color:#00a8ff;font-size:.7rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px;}
-.yung-fact strong{font-size:1.15rem;color:#fff;line-height:1.4;}
-.yung-note{max-width:1150px;margin:0 auto;color:#aaa;font-size:.78rem;line-height:1.7;}
-.yung-actions{max-width:1150px;margin:30px auto 0;display:flex;gap:14px;flex-wrap:wrap;}
-.yung-actions a{display:inline-block;padding:14px 22px;text-decoration:none;font-size:.72rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;border:1px solid #00a8ff;color:#fff;transition:.2s;}
-.yung-actions a:hover{background:#00a8ff;color:#111;}
-@media(max-width:700px){.yung-section{padding:75px 4%;}.yung-cover{grid-template-columns:1fr;}.yung-cover img{max-height:620px;}.yung-info{padding:30px 24px;}.yung-facts{grid-template-columns:1fr;}.yung-intro h2{letter-spacing:-1.5px;}}
-
-/* =========================================
-   CCME / AITANA
-========================================= */
-
-.ccme-section{
-    width:100%;
-    padding:110px 5%;
-    background:
-        radial-gradient(
-            circle at top right,
-            rgba(0,168,255,.10),
-            transparent 35%
-        ),
-        #f4f1eb;
-}
-
-.ccme-intro{
-    width:100%;
-    max-width:1200px;
-    margin:0 auto 55px;
-    text-align:center;
-}
-
-.ccme-kicker{
-    display:inline-block;
-    color:#00a8ff;
-    font-size:.85rem;
-    font-weight:800;
-    letter-spacing:3px;
-    text-transform:uppercase;
-    margin-bottom:18px;
-}
-
-.ccme-intro h2{
-    font-size:clamp(3rem,7vw,6rem);
-    line-height:1;
-    margin-bottom:25px;
-    color:#171717;
-}
-
-.ccme-intro p{
-    max-width:900px;
-    margin:auto;
-    color:#555;
-    line-height:1.9;
-    font-size:1.08rem;
-}
-
-.ccme-cover{
-    width:100%;
-    max-width:1500px;
-    margin:0 auto 70px;
-    position:relative;
-    overflow:hidden;
-    border:1px solid #00a8ff44;
-    box-shadow:0 0 45px #00a8ff18;
-}
-
-.ccme-cover img{
-    width:100%;
-    height:650px;
-    display:block;
-    object-fit:cover;
-    object-position:center;
-}
-
-.ccme-cover-caption{
-    position:absolute;
-    left:0;
-    right:0;
-    bottom:0;
-    padding:100px 40px 35px;
-    background:linear-gradient(
-        transparent,
-        rgba(0,0,0,.95)
-    );
-    color:white;
-}
-
-.ccme-cover-caption strong{
-    font-size:1.8rem;
-}
-
-.ccme-cover-caption span{
-    display:block;
-    margin-top:10px;
-    color:#d8d8d8;
-    font-size:.95rem;
-}
-
-.ccme-story{
-    width:100%;
-    max-width:1000px;
-    margin:0 auto 80px;
-}
-
-.ccme-story p{
-    color:#444;
-    line-height:1.9;
-    font-size:1.05rem;
-    margin-bottom:20px;
-}
-
-.ccme-story .lead{
-    font-size:1.3rem;
-    color:#171717;
-}
-
-.ccme-gallery{
-    width:100%;
-    max-width:1600px;
-    margin:0 auto;
-}
-
-.ccme-gallery h3{
-    font-size:clamp(2rem,4vw,3rem);
-    margin-bottom:40px;
-    text-align:center;
-}
-
-.ccme-gallery-grid{
-    width:100%;
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:25px;
-}
-
-.ccme-photo{
-    position:relative;
-    width:100%;
-    height:550px;
-    overflow:hidden;
-    background:#fff;
-    border:1px solid #00a8ff2b;
-}
-
-.ccme-photo img{
-    width:100%;
-    height:100%;
-    display:block;
-    object-fit:cover;
-    transition:.5s;
-}
-
-.ccme-photo:hover img{
-    transform:scale(1.06);
-}
-
-.ccme-photo-info{
-    position:absolute;
-    left:0;
-    right:0;
-    bottom:0;
-    padding:80px 25px 25px;
-    background:linear-gradient(
-        transparent,
-        rgba(0,0,0,.95)
-    );
-    color:white;
-}
-
-.ccme-photo-info h4{
-    font-size:1.5rem;
-}
-
-.ccme-photo-info span{
-    color:#00a8ff;
-    font-size:.78rem;
-    letter-spacing:2px;
-    text-transform:uppercase;
-    font-weight:700;
-}
-
-
-/* =========================================
-   AITANA
-========================================= */
-
-.aitana-section{
-    background:
-        radial-gradient(
-            circle at top left,
-            rgba(80,130,255,.10),
-            transparent 35%
-        ),
-        #f4f1eb;
-}
-
-.aitana-facts{
-    width:100%;
-    max-width:1200px;
-    margin:0 auto 80px;
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:15px;
-}
-
-.aitana-fact{
-    padding:25px;
-    background:#fff;
-    border:1px solid #00a8ff33;
-    border-radius:14px;
-}
-
-.aitana-fact span{
-    display:block;
-    color:#00a8ff;
-    font-size:.72rem;
-    font-weight:800;
-    letter-spacing:2px;
-    margin-bottom:10px;
-}
-
-.aitana-fact strong{
-    display:block;
-    color:#171717;
-    line-height:1.35;
-}
-
-
-/* =========================================
-   EVENTOS
-========================================= */
-
-.agenda{
-    background:#e9f2f8;
-}
-
-.evento{
-    max-width:1200px;
-    margin:0 auto 20px;
-    padding:25px;
-    border-left:4px solid #00a8ff;
-    background:#fff;
-    border-radius:10px;
-}
-
-.evento h4{
-    color:#00a8ff;
-    margin-bottom:8px;
-}
-
-
-/* =========================================
-   NEWSLETTER
-========================================= */
-
-.newsletter{
-    text-align:center;
-    padding:120px 5%;
-    background:#f4f1eb;
-}
-
-.newsletter h2{
-    font-size:clamp(2.2rem,5vw,3.5rem);
-    margin-bottom:20px;
-    color:#171717;
-}
-
-
-/* =========================================
-   CONTACTO
-========================================= */
-
-.contacto-section{
-    background:#f7f6f3;
-    border-top:1px solid #d9d9d6;
-}
-
-.contacto-intro{
-    max-width:700px;
-    margin:0 auto 40px;
-    color:#666;
-    line-height:1.7;
-}
-
-.contact-form{
-    width:100%;
-    max-width:900px;
-    margin:0 auto;
-    text-align:left;
-}
-
-.contact-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:20px;
-}
-
-.contact-field{
-    margin-bottom:20px;
-}
-
-.contact-field label{
-    display:block;
-    margin-bottom:8px;
-    color:#111;
-    font-size:.75rem;
-    font-weight:800;
-    letter-spacing:1.5px;
-    text-transform:uppercase;
-}
-
-.contact-field input,
-.contact-field textarea{
-    width:100%;
-    padding:15px 16px;
-    border:1px solid #d0d0cd;
-    background:#fff;
-    color:#111;
-    font-family:'Montserrat',sans-serif;
-    font-size:.9rem;
-    outline:none;
-    transition:.3s;
-}
-
-.contact-field textarea{
-    resize:vertical;
-    min-height:170px;
-}
-
-.contact-field input:focus,
-.contact-field textarea:focus{
-    border-color:#00a8ff;
-    box-shadow:0 0 0 2px rgba(0,168,255,.08);
-}
-
-.contact-submit{
-    padding:15px 28px;
-    border:0;
-    background:#111;
-    color:#fff;
-    font-family:'Montserrat',sans-serif;
-    font-size:.75rem;
-    font-weight:800;
-    letter-spacing:1.5px;
-    cursor:pointer;
-    transition:.3s;
-}
-
-.contact-submit:hover{
-    background:#00a8ff;
-}
-
-.contact-submit:disabled{
-    opacity:.6;
-    cursor:not-allowed;
-}
-
-.contact-note{
-    min-height:20px;
-    margin-top:18px;
-    color:#777;
-    font-size:.78rem;
-    line-height:1.5;
-}
-
-
-/* =========================================
-   FOOTER
-========================================= */
-
-footer{
-    padding:50px;
-    text-align:center;
-    border-top:1px solid #00a8ff33;
-    background:#171717;
-    color:white;
-}
-
-footer p{
-    margin-top:10px;
-    color:#bbbbbb;
-}
-
-
-/* =========================================
-   TABLET
-========================================= */
-
-@media(max-width:1100px){
-
-    .grid{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-    .ccme-gallery-grid{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-    .ccme-photo{
-        height:500px;
-    }
-
-    .aitana-facts{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-}
-
-
-/* =========================================
-   MÓVIL
-========================================= */
-
-@media(max-width:700px){
-
-    header{
-        padding:16px 5%;
-    }
-
-    .logo{
-        font-size:1.25rem;
-    }
-
-    nav{
-        display:none;
-    }
-
-    .hero{
-        margin-top:70px;
-        min-height:calc(100vh - 70px);
-        padding:70px 7% 65px;
-    }
-
-    .hero-content h1{
-        font-size:clamp(3rem,15vw,5rem);
-        letter-spacing:-3px;
-    }
-
-    .hero-content p{
-        font-size:1rem;
-    }
-
-    .buttons{
-        flex-direction:column;
-        align-items:flex-start;
-    }
-
-    .btn{
-        width:auto;
-    }
-
-    .section,
-    .ccme-section{
-        padding:75px 4%;
-    }
-
-    .grid{
-        grid-template-columns:1fr;
-        gap:20px;
-    }
-
-    .card img{
-        height:250px;
-    }
-
-    .ccme-cover img{
-        height:450px;
-    }
-
-    .ccme-gallery-grid{
-        grid-template-columns:1fr;
-        gap:20px;
-    }
-
-    .ccme-photo{
-        height:500px;
-    }
-
-    .ccme-photo-info{
-        padding:70px 20px 20px;
-    }
-
-    .aitana-facts{
-        grid-template-columns:1fr;
-        margin-bottom:55px;
-    }
-
-    .contact-grid{
-        grid-template-columns:1fr;
-        gap:0;
-    }
-
-    .contact-submit{
-        width:100%;
-    }
-
-}
-
-
-
-/* =========================================
-   GUILLO RIST · EN NEGATIVO
-========================================= */
-.guillo-section{background:#f4f1eb;padding:110px 5%;}
-.guillo-intro{max-width:1100px;margin:0 auto 55px;text-align:center;}
-.guillo-kicker{display:inline-block;color:#00a8ff;font-size:.78rem;font-weight:800;letter-spacing:3px;text-transform:uppercase;margin-bottom:20px;}
-.guillo-intro h2{font-size:clamp(3rem,7vw,6rem);line-height:.95;letter-spacing:-3px;margin-bottom:25px;color:#171717;}
-.guillo-intro h2 span{color:#00a8ff;}
-.guillo-intro p{max-width:850px;margin:auto;color:#555;font-size:1.05rem;line-height:1.9;}
-.guillo-cover{max-width:1150px;margin:0 auto 65px;display:grid;grid-template-columns:1fr 1fr;background:#fff;border:1px solid #ddd;}
-.guillo-cover img{width:100%;height:100%;min-height:550px;object-fit:cover;object-position:center top;display:block;}
-.guillo-info{padding:55px 45px;display:flex;flex-direction:column;justify-content:center;}
-.guillo-info .eyebrow{color:#00a8ff;font-size:.72rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:18px;}
-.guillo-info h3{font-size:clamp(2rem,4vw,3.5rem);line-height:1;margin-bottom:25px;color:#171717;}
-.guillo-info p{color:#555;line-height:1.85;margin-bottom:18px;font-size:.95rem;}
-.guillo-destinations{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:20px;}
-.guillo-destination{background:#171717;color:#fff;padding:35px;border-bottom:4px solid #00a8ff;}
-.guillo-destination span{display:block;color:#00a8ff;font-size:.7rem;font-weight:800;letter-spacing:2px;margin-bottom:12px;}
-.guillo-destination h4{font-size:1.8rem;margin-bottom:12px;}
-.guillo-destination p{color:#ccc;line-height:1.7;font-size:.9rem;}
-@media(max-width:700px){.guillo-section{padding:75px 4%;}.guillo-cover{grid-template-columns:1fr;}.guillo-cover img{min-height:0;height:auto;}.guillo-info{padding:35px 25px;}.guillo-destinations{grid-template-columns:1fr;}}
-
-
-/* =========================================
-   JAY WHEELER · LA VOZ FAVORITA WORLD TOUR
-========================================= */
-.jay-card-photo{
-    display:block;
-    width:100%;
-    height:290px;
-    object-fit:cover;
-    object-position:center 25%;
-    background:#101820;
-}
-.jay-photo-wrap{
-    max-width:1200px;
-    margin:0 auto 35px;
-    overflow:hidden;
-    background:#101820;
-    border:1px solid #00a8ff66;
-}
-.jay-feature-photo{
-    display:block;
-    width:100%;
-    max-height:650px;
-    min-height:300px;
-    object-fit:cover;
-    object-position:center 25%;
-}
-.jay-section{
-    background:#101820;
-    color:#fff;
-}
-.jay-section .ccme-intro h2,
-.jay-section .ccme-story .lead{
-    color:#fff;
-}
-.jay-section .ccme-intro p,
-.jay-section .ccme-story p{
-    color:#d0d7dc;
-}
-.jay-cover{
-    max-width:1200px;
-    min-height:440px;
-    margin:0 auto 65px;
-    padding:55px;
-    display:flex;
-    flex-direction:column;
-    justify-content:flex-end;
-    align-items:flex-start;
-    background:
-        radial-gradient(circle at 78% 25%, rgba(0,168,255,.55), transparent 30%),
-        linear-gradient(135deg,#152d40 0%,#0b1118 58%,#030609 100%);
-    border:1px solid #00a8ff66;
-}
-.jay-cover .jay-cover-kicker{
-    color:#8edcff;
-    font-size:.75rem;
-    font-weight:800;
-    letter-spacing:3px;
-    text-transform:uppercase;
-    margin-bottom:18px;
-}
-.jay-cover h3{
-    max-width:850px;
-    color:#fff;
-    font-size:clamp(2.7rem,7vw,6.2rem);
-    line-height:.9;
-    letter-spacing:-3px;
-    margin-bottom:20px;
-}
-.jay-cover p{
-    color:#d0d7dc;
-    font-size:1rem;
-    line-height:1.7;
-}
-.jay-facts{
-    max-width:1200px;
-    margin:0 auto 45px;
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:15px;
-}
-.jay-fact{
-    padding:24px;
-    background:#192630;
-    border:1px solid #344854;
-    border-bottom:3px solid #00a8ff;
-}
-.jay-fact span{
-    display:block;
-    color:#8edcff;
-    font-size:.68rem;
-    font-weight:800;
-    letter-spacing:2px;
-    margin-bottom:10px;
-}
-.jay-fact strong{
-    color:#fff;
-    line-height:1.45;
-}
-.jay-note{
-    max-width:1200px;
-    margin:0 auto;
-    color:#aebbc3;
-    font-size:.78rem;
-    line-height:1.7;
-}
-.jay-actions{
-    max-width:1200px;
-    margin:30px auto 0;
-    display:flex;
-    gap:14px;
-    flex-wrap:wrap;
-}
-.jay-actions a{
-    display:inline-block;
-    padding:14px 22px;
-    text-decoration:none;
-    font-size:.72rem;
-    font-weight:800;
-    letter-spacing:1.2px;
-    text-transform:uppercase;
-    border:1px solid #00a8ff;
-    color:#fff;
-    transition:.2s;
-}
-.jay-actions a:hover{
-    background:#00a8ff;
-    color:#071018;
-}
-@media(max-width:700px){
-    .jay-section{padding:75px 4%;}
-    .jay-cover{min-height:360px;padding:28px;}
-    .jay-feature-photo{min-height:220px;max-height:430px;}
-    .jay-cover h3{letter-spacing:-1.5px;}
-    .jay-facts{grid-template-columns:1fr;}
-    .jay-actions{flex-direction:column;}
-    .jay-actions a{text-align:center;}
-}
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#070b13;--panel:#0d1421;--panel2:#111c2c;--ink:#f2f7ff;--muted:#9ba9bd;--line:rgba(132,177,226,.18);--blue:#16c8ff;--blue2:#087bff;--glow:0 0 32px rgba(22,200,255,.22);--max:1240px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:'Manrope',sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden;line-height:1.6}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 82% 4%,rgba(0,125,255,.13),transparent 34%),radial-gradient(ellipse at 5% 48%,rgba(0,198,255,.07),transparent 30%),linear-gradient(180deg,#070b13,#080e18 60%,#070b13)}
+a{color:inherit}
+header{position:sticky;top:0;z-index:99;min-height:78px;padding:15px max(5%,calc((100% - var(--max))/2));display:flex;align-items:center;justify-content:space-between;gap:28px;background:rgba(7,11,19,.86);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.logo{font-size:1.08rem;letter-spacing:.13em;font-weight:900;white-space:nowrap;color:#fff}.logo span{color:var(--blue)}
+nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,34px)}nav a{text-decoration:none;color:#b9c5d5;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;transition:.2s}nav a:hover{color:var(--blue);text-shadow:0 0 16px rgba(22,200,255,.55)}
+.hero{position:relative;min-height:620px;padding:clamp(95px,13vw,170px) 6% 115px;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(7,11,19,.98) 0%,rgba(7,11,19,.88) 48%,rgba(7,11,19,.35) 100%),radial-gradient(ellipse at 78% 45%,rgba(0,143,255,.2),transparent 42%)}
+.hero:before{content:none}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(22,200,255,.2);border-radius:50%;right:-150px;bottom:-260px;box-shadow:0 0 0 45px rgba(22,200,255,.025),0 0 0 90px rgba(22,200,255,.02)}
+.hero-content{width:100%;max-width:var(--max);margin:auto;position:relative;z-index:2;text-align:left}.hero-kicker,.section-heading-editorial>span{display:flex;align-items:center;gap:12px;color:var(--blue);font:500 .68rem 'DM Mono',monospace;letter-spacing:.2em;text-transform:uppercase}.hero-kicker:before{content:"";width:34px;height:1px;background:var(--blue);box-shadow:0 0 12px var(--blue)}
+.hero-content h1{max-width:980px;margin:28px 0 24px;font-size:clamp(3.6rem,9.5vw,9rem);line-height:.86;letter-spacing:-.085em;font-weight:900;color:#f5f8ff}.hero-content h1 span{display:block;color:var(--blue);text-shadow:0 0 38px rgba(22,200,255,.18)}.hero-content p{max-width:550px;color:#aab8ca;font-size:1rem;line-height:1.9}.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;text-decoration:none;text-transform:uppercase;letter-spacing:.12em;font-size:.68rem;font-weight:900;border:1px solid var(--blue);transition:.25s}.btn-primary{background:var(--blue);color:#06101a;box-shadow:0 0 24px rgba(22,200,255,.2)}.btn-primary:hover{background:#fff;border-color:#fff;box-shadow:var(--glow)}.btn-secondary{color:#eaf7ff;background:rgba(255,255,255,.025);border-color:rgba(208,229,255,.28)}.btn-secondary:hover{border-color:var(--blue);color:var(--blue);background:rgba(22,200,255,.07)}
+.section{width:100%;padding:100px 6%;background:transparent}.section-heading-editorial{max-width:var(--max);margin:0 auto 44px}.section-heading-editorial>span{margin-bottom:16px}.section-heading-editorial .title{text-align:left;margin:0 0 12px;color:#f4f8ff;font-size:clamp(2rem,4vw,3.8rem);letter-spacing:-.06em;line-height:1.04}.section-heading-editorial p{color:var(--muted);max-width:560px;font-size:.92rem}.grid{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{min-width:0;position:relative;overflow:hidden;display:flex;flex-direction:column;background:linear-gradient(155deg,rgba(18,30,47,.96),rgba(9,15,25,.98));border:1px solid var(--line);transition:transform .28s,border-color .28s,box-shadow .28s}.card:hover{transform:translateY(-6px);border-color:rgba(22,200,255,.65);box-shadow:0 18px 50px rgba(0,0,0,.28),0 0 25px rgba(22,200,255,.08)}.card:after{content:"";position:absolute;top:0;left:0;width:38px;height:2px;background:var(--blue);box-shadow:0 0 16px var(--blue)}.card img{width:100%;height:245px;object-fit:cover;display:block;background:#101a29;filter:saturate(.88);transition:transform .5s,filter .5s}.card:hover img{transform:scale(1.035);filter:saturate(1.08)}.card-content{padding:23px 23px 25px;display:flex;flex-direction:column;align-items:flex-start;flex:1}.card-content h3{font-size:1.05rem;line-height:1.42;letter-spacing:-.025em;color:#f3f7ff;margin-bottom:12px}.card-content p{font-size:.82rem;line-height:1.75;color:#9eacc0;margin-bottom:22px}.card-link{margin-top:auto;color:var(--blue);font:500 .7rem 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em;text-decoration:none;border-bottom:1px solid rgba(22,200,255,.35);padding-bottom:5px}.card-link:hover{color:#fff;border-color:#fff}
+.agenda{background:linear-gradient(180deg,rgba(10,18,30,.4),rgba(12,23,38,.88));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.agenda .title{text-align:left;max-width:var(--max);margin:0 auto 18px;color:#f4f8ff;font-size:clamp(2rem,4vw,3.5rem);letter-spacing:-.06em}.agenda-updated{max-width:var(--max)!important;margin:0 auto 28px!important;color:var(--muted)!important;font-size:.78rem}.evento{max-width:var(--max);margin:0 auto 12px;padding:22px 24px;background:rgba(16,28,44,.72);border:1px solid var(--line);border-left:2px solid var(--blue)}.evento h4{font-size:1rem;margin-bottom:5px;color:#f5f8ff}.evento p{font-size:.82rem;color:#aab8ca}.evento a{display:inline-block;color:var(--blue);font-size:.75rem;text-decoration:none;margin-top:5px}.evento a:hover{color:#fff}
+.newsletter{padding:76px 6%;text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(0,147,255,.16),transparent 65%),#0a111d;border-top:1px solid var(--line)}.newsletter h2{font-size:clamp(1.8rem,4vw,3rem);letter-spacing:-.05em;color:#f5f8ff;margin-bottom:12px}.newsletter p{color:var(--muted)!important;font-size:.9rem}.newsletter input{width:min(360px,100%);padding:14px 16px;margin:10px 6px 0 0;background:#0d1928;border:1px solid rgba(160,194,228,.25);color:#fff;outline:none}.newsletter input:focus{border-color:var(--blue)}.newsletter button,.contact-submit{padding:14px 20px;border:1px solid var(--blue);background:var(--blue);color:#04101a;font-weight:900;font-size:.7rem;letter-spacing:.1em;cursor:pointer}.newsletter button:hover,.contact-submit:hover{background:#fff;border-color:#fff}
+.contacto-section{background:#080e18}.contacto-intro{max-width:600px;margin:0 auto 30px;color:var(--muted);line-height:1.8}.contact-form{max-width:760px;margin:0 auto;text-align:left}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.contact-field{display:flex;flex-direction:column;gap:7px;margin-bottom:16px}.contact-field label{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:#b8c8db;font-weight:800}.contact-field input,.contact-field textarea{width:100%;padding:14px 15px;border:1px solid rgba(160,194,228,.22);background:#0d1928;color:#f3f8ff;font:inherit;font-size:.85rem;outline:none;resize:vertical}.contact-field input:focus,.contact-field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(22,200,255,.07)}.contact-submit{min-width:190px}.contact-note{margin-top:15px;font-size:.82rem}
+footer{padding:34px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;background:#05080e;border-top:1px solid var(--line)}footer h3{font-size:.85rem;letter-spacing:.15em;color:#eaf5ff}footer p{font: .65rem 'DM Mono',monospace;color:#718096}
+@media(max-width:850px){header{padding:14px 5%;align-items:flex-start;flex-direction:column;gap:12px}.logo{font-size:1rem}nav{width:100%;gap:18px;overflow-x:auto;padding-bottom:3px}nav a{font-size:.62rem;white-space:nowrap}.hero{min-height:560px;padding:110px 6% 90px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card img{height:220px}}
+@media(max-width:560px){.hero{min-height:530px;padding:90px 6% 80px}.hero-content h1{font-size:clamp(3.35rem,17vw,5.4rem);letter-spacing:-.09em}.hero-content p{font-size:.9rem}.section{padding:72px 5%}.grid{grid-template-columns:1fr;gap:14px}.card img{height:235px}.card-content{padding:20px}.contact-grid{grid-template-columns:1fr;gap:0}.newsletter button{margin-top:10px;width:100%}.newsletter input{width:100%;margin-right:0}footer{align-items:flex-start;flex-direction:column}.section-heading-editorial{margin-bottom:30px}}
 
 </style>
 </head>
@@ -1035,6 +76,7 @@ footer p{
 <a href="#contacto">
             Contacto
         </a>
+<a href="https://www.instagram.com/ultimatum.magazine/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
 </nav>
 </header>
 <!-- =========================================
@@ -1043,14 +85,14 @@ footer p{
 <section class="hero" id="inicio">
 <div class="hero-content">
 <div class="hero-kicker">
-            MÚSICA · CULTURA · EVENTOS
+            CONCIERTOS · EVENTOS · ACTUALIDAD MUSICAL
         </div>
 <h1>
             ULTIMATUM <span>MAGAZINE</span>
 </h1>
 <p>
-            Actualidad musical, conciertos, festivales, entrevistas y cultura.
-            Información, cobertura y mirada editorial.
+            No venimos a contarte lo de siempre. Música en directo, cultura y nuevas voces,
+            contadas desde dentro y con nuestra propia mirada.
         </p>
 <div class="buttons">
 <a class="btn btn-primary" href="#noticias">
@@ -1071,10 +113,10 @@ footer p{
             01 / ACTUALIDAD
         </span>
 <h2 class="title">
-            Historias destacadas
+            Lo que está pasando
         </h2>
 <p>
-            Las noticias y coberturas que marcan la actualidad de Ultimatum Magazine.
+            Crónicas, primeras filas y nombres que merece la pena tener en el radar.
         </p>
 </div>
 <div class="grid">
@@ -1151,27 +193,25 @@ footer p{
 ========================================= -->
 <section class="section agenda" id="eventos">
 <h2 class="title">
-        Próximos conciertos en Madrid
+        La agenda
     </h2>
 <p class="agenda-updated" style="max-width:1200px;margin:0 auto 28px;color:#555;line-height:1.6;">
-        Agenda revisada el 4 de diciembre de 2026. Fechas y horarios sujetos a posibles cambios por parte de los organizadores.
+        Agenda actualizada el 21 de diciembre de 2026. Fechas y horarios sujetos a posibles cambios por parte de los organizadores.
     </p>
 <div class="evento">
-<h4>Sticky M.A. · Gira 2026–2027</h4>
-<p>Domingo 13 de diciembre de 2026 · 19:00 h · Sala BUT (Ochoymedio) · Madrid</p>
-<p style="margin-top:8px;"><strong>Estado:</strong> entradas agotadas según la sala.</p>
-<p style="margin-top:8px;"><a href="https://ochoymedioclub.com/conciertos/sticky-m-a-13/" rel="noopener noreferrer" target="_blank">Información del concierto · Ochoymedio</a></p>
+<h4>La Oreja de Van Gogh · Tantas cosas que contar Tour 2026</h4>
+<p>Miércoles 30 de diciembre de 2026 · Apertura de puertas 19:00 h · Concierto 20:30 h · Movistar Arena · Madrid</p>
+<p style="margin-top:8px;"><a href="https://www.movistararena.es/programacion/evento/la-oreja-de-van-gogh-tantas-cosas-que-contar-tour-2026" rel="noopener noreferrer" target="_blank">Información y entradas · Movistar Arena</a></p>
 </div>
 <div class="evento">
-<h4>Jay Wheeler · La Voz Favorita World Tour</h4>
-<p>Domingo 13 de diciembre de 2026 · Apertura de puertas 19:00 h · Concierto 20:30 h · Movistar Arena · Madrid</p>
-<p style="margin-top:8px;"><a href="https://movistararena.es/programacion/evento/jay-wheeler-la-voz-favorita-world-tour" rel="noopener noreferrer" target="_blank">Información y entradas · Movistar Arena</a></p>
+<h4>Cupido · Amor Compartido Tour 26/27</h4>
+<p>Martes 29 de diciembre de 2026 · Apertura de puertas 19:30 h · Concierto 21:00 h · La Riviera · Madrid</p>
+<p style="margin-top:8px;"><a href="https://lasttour.org/es/agenda/cupido/" rel="noopener noreferrer" target="_blank">Información y entradas · Last Tour</a></p>
 </div>
 <div class="evento">
-<h4>Ruslana · Gira 2026</h4>
-<p>Domingo 20 de diciembre de 2026 · 21:00 h · Live Las Ventas · Madrid</p>
-<p style="margin-top:8px;">Apertura de puertas: 20:00 h. Una de las últimas fechas de su gira de 2026.</p>
-<p style="margin-top:8px;"><a href="https://www.ticketmaster.es/event/ruslana-entradas/1813818976" rel="noopener noreferrer" target="_blank">Información y entradas · Ticketmaster</a></p>
+<h4>La Zowi · Voyeur</h4>
+<p>Domingo 28 de febrero de 2027 · 21:00 h · Live Las Ventas · Madrid</p>
+<p style="margin-top:8px;"><a href="https://www.livelasventas.com/eventos/la-zowi-2027-02-28/" rel="noopener noreferrer" target="_blank">Información y entradas · Live Las Ventas</a></p>
 </div>
 </section>
 <!-- =========================================
@@ -1179,13 +219,13 @@ footer p{
 ========================================= -->
 <section class="newsletter">
 <h2>
-        Únete a Ultimatum Magazine
+        Entra en el universo Ultimatum
     </h2>
 <p style="
         margin-bottom:30px;
         color:#666;
         ">
-        Recibe noticias, entrevistas y eventos exclusivos.
+        Novedades, coberturas y música. Directo a tu bandeja de entrada.
     </p>
 <input placeholder="Tu correo electrónico" type="email"/>
 <button>
@@ -1245,7 +285,7 @@ footer p{
         ULTIMATUM MAGAZINE
     </h3>
 <p>
-        © 2026 Todos los derechos reservados.
+        © 2026 Ultimatum Magazine · Todos los derechos reservados.
     </p>
 </footer>
 <!-- =========================================
